@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToolsPlus | 100+ Free Online Web Tools &amp; Utilities</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="ToolsPlus is a free premium suite of 100+ online web tools. Explore interactive image compressors, QR generators, JSON formatters, calculators, and a utility directory.">
+    <meta name="keywords" content="ToolsPlus, online tools, free web utilities, AI caption generator, AI hashtag generator, free image compressor, background remover online, QR code generator download, secure password generator, JSON formatter lint, meta tag generator seo, BMI calculator, GST calculator, age calculator online, developer tools, SEO checkers">
+    <meta name="author" content="ToolsPlus Team">
+    <meta name="robots" content="index, follow">
+
+    <!-- Canonical Link -->
+    
+
+    
+
+    <!-- Favicons & Apple Touch Icons -->
+    <link rel="shortcut icon" type="image/x-icon" href="favicon.ico?v=1.2">
+    <link rel="icon" type="image/png" href="logo.png?v=1.2">
+    <link rel="apple-touch-icon" href="logo.png?v=1.2">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="ToolsPlus | 100+ Powerful Online Tools in One Place">
+    <meta property="og:description" content="Access AI tools, SEO tools, image tools, developer tools, and calculators for free. Futuristic, clean, mobile-first, and ultra-fast.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&h=630&q=80">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="ToolsPlus | 100+ Powerful Online Tools in One Place">
+    <meta property="twitter:description" content="Access AI tools, SEO tools, image tools, developer tools, and calculators for free. Futuristic, clean, mobile-first, and ultra-fast.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    
+
+    <!-- Core Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Sticky Navbar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#/" class="logo">
+                <div class="logo-icon" style="padding: 0; overflow: hidden; background: transparent; box-shadow: none;">
+                    <img src="logo.png?v=1.2" alt="ToolsPlus" width="32" height="32" style="width: 100%; height: 100%; object-fit: cover; border-radius: 8px;">
+                </div>
+                <span class="logo-text">TOOLS<span class="text-gradient">PLUS</span></span>
+            </a>
+
+            <!-- Search in Header (Desktop Only) -->
+            <div class="nav-search-wrapper">
+                <i data-lucide="search" class="search-icon"></i>
+                <input type="text" id="global-search-input" placeholder="Search 100+ tools (e.g. QR, Compressor...)" autocomplete="off">
+                <span class="shortcut">/</span>
+                <div id="search-dropdown-results" class="search-dropdown hidden"></div>
+            </div>
+
+            <!-- Desktop Menu -->
+            <nav class="nav-menu">
+                <a href="#/" class="nav-link active" data-route="home">Home</a>
+                <a href="#/tools" class="nav-link" data-route="tools">All Tools</a>
+                <div class="nav-dropdown-trigger">
+                    <span class="nav-link">Categories <i data-lucide="chevron-down" style="width: 14px; height: 14px; margin-left: 2px;"></i></span>
+                    <div class="nav-dropdown">
+                        <a href="#/category/ai">AI Tools</a>
+                        <a href="#/category/seo">SEO Tools</a>
+                        <a href="#/category/image">Image Tools</a>
+                        <a href="#/category/text">Text Tools</a>
+                        <a href="#/category/developer">Developer Tools</a>
+                        <a href="#/category/calculator">Calculators</a>
+                        <a href="#/category/social">Social Media</a>
+                    </div>
+                </div>
+                <a href="#/blog" class="nav-link" data-route="blog">Blog</a>
+                <a href="#/about" class="nav-link" data-route="about">About</a>
+                <a href="#/contact" class="nav-link" data-route="contact">Contact</a>
+            </nav>
+
+            <!-- Actions: Theme Toggle + Menu Button -->
+            <div class="nav-actions">
+                <!-- Theme Toggle -->
+                <button id="theme-toggle-btn" class="icon-btn" title="Toggle Light/Dark Mode" aria-label="Toggle theme">
+                    <i data-lucide="moon" class="dark-icon"></i>
+                    <i data-lucide="sun" class="light-icon hidden"></i>
+                </button>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="icon-btn mobile-only" title="Open Menu" aria-label="Toggle navigation drawer">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Slide-out Menu Drawer -->
+    <div id="mobile-sidebar" class="mobile-drawer">
+        <div class="drawer-overlay"></div>
+        <div class="drawer-content">
+            <div class="drawer-header">
+                <div class="logo">
+                    <div class="logo-icon" style="padding: 0; overflow: hidden; background: transparent; box-shadow: none;">
+                        <img src="logo.png?v=1.2" alt="ToolsPlus" width="32" height="32" style="width: 100%; height: 100%; object-fit: cover; border-radius: 8px;">
+                    </div>
+                    <span class="logo-text">TOOLS<span class="text-gradient">PLUS</span></span>
+                </div>
+                <button id="close-mobile-btn" class="icon-btn" aria-label="Close menu">
+                    <i data-lucide="x"></i>
+                </button>
+            </div>
+            
+            <!-- Mobile Search -->
+            <div class="mobile-search-wrapper">
+                <i data-lucide="search" class="search-icon"></i>
+                <input type="text" id="mobile-search-input" placeholder="Search tools..." autocomplete="off">
+            </div>
+
+            <nav class="drawer-nav">
+                <a href="#/" class="drawer-link active" data-route="home">Home</a>
+                <a href="#/tools" class="drawer-link" data-route="tools">All Tools</a>
+                
+                <div class="drawer-category-title">Categories</div>
+                <div class="drawer-categories-grid">
+                    <a href="#/category/ai" class="drawer-cat-link"><i data-lucide="sparkles"></i> AI Tools</a>
+                    <a href="#/category/seo" class="drawer-cat-link"><i data-lucide="globe"></i> SEO Tools</a>
+                    <a href="#/category/image" class="drawer-cat-link"><i data-lucide="image"></i> Image Tools</a>
+                    <a href="#/category/text" class="drawer-cat-link"><i data-lucide="type"></i> Text Tools</a>
+                    <a href="#/category/developer" class="drawer-cat-link"><i data-lucide="code"></i> Dev Tools</a>
+                    <a href="#/category/calculator" class="drawer-cat-link"><i data-lucide="percent"></i> Calculators</a>
+                    <a href="#/category/social" class="drawer-cat-link"><i data-lucide="share-2"></i> Social Media</a>
+                </div>
+
+                <div class="drawer-divider"></div>
+                
+                <a href="#/blog" class="drawer-link" data-route="blog">Blog</a>
+                <a href="#/about" class="drawer-link" data-route="about">About</a>
+                <a href="#/contact" class="drawer-link" data-route="contact">Contact</a>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Main Workspace Container -->
+    <!-- Main Workspace Container -->
+    <main id="app-content">
+        <!-- SEO Fallback Content for Crawlers (Replaced dynamically by JS for users) -->
+        <article class="seo-fallback-content">
+            <header>
+                <h1>ToolsPlus | 100+ Free Online Web Tools &amp; Utilities</h1>
+                <p>Welcome to <strong>ToolsPlus</strong>, the ultimate dashboard of fully-optimized client-side developer utilities, SEO checkers, photo resizers, and mathematical calculators. ToolsPlus was engineered from the ground up to solve privacy and speed restrictions on the web.</p>
+            </header>
+
+            <section>
+                <h2>100% Secure, Client-Side Tools for Creators and Developers</h2>
+                <p>Unlike standard utility platforms that upload your personal files and code arrays to external cloud servers, ToolsPlus processes all your data locally in your browser memory. Your images, JSON data, and passwords never leave your device.</p>
+            </section>
+
+            <section>
+                <h2>Popular Categories and Free Interactive Tools</h2>
+                
+                <h3>High-Fidelity Image &amp; Graphic Utilities</h3>
+                <ul>
+                    <li><strong><a href="./#/tool/image-compressor">Image Compressor</a>:</strong> Compress JPG, PNG, and WebP images locally using high-fidelity HTML5 Canvas scaling without losing quality.</li>
+                    <li><strong><a href="./#/tool/background-remover">Background Remover</a>:</strong> Clean background masks using key-color chroma filtering and alpha channel transparency previews.</li>
+                    <li><strong><a href="./#/tool/qr-code-generator">QR Code Generator</a>:</strong> Generate downloadable high-quality QR codes for URLs, text, or Wi-Fi configurations.</li>
+                    <li><strong><a href="./#/tool/webp-converter">WebP Image Converter</a>:</strong> Convert JPG or PNG arrays into speed-optimized WebP assets.</li>
+                    <li><strong><a href="./#/tool/image-resizer">Bulk Image Resizer</a>:</strong> Set explicit pixel constraints to resize batch graphic files.</li>
+                    <li><strong><a href="./#/tool/meme-generator">Meme Generator Studio</a>:</strong> Overlay modern bold captions onto custom image frames.</li>
+                    <li><strong><a href="./#/tool/icon-maker">Favicon Generator Studio</a>:</strong> Convert image files into multi-size structured ICO file formats.</li>
+                    <li><strong><a href="./#/tool/image-rotator">Image Flip &amp; Rotator</a>:</strong> Rotate batch image files or mirror them across horizontal axes.</li>
+                    <li><strong><a href="./#/tool/image-cropper">Precision Image Cropper</a>:</strong> Crop custom areas from image files using smart aspect ratio grids.</li>
+                    <li><strong><a href="./#/tool/image-to-pdf">Image to PDF Converter</a>:</strong> Flatten custom graphics into single or multi-page PDF sheets.</li>
+                    <li><strong><a href="./#/tool/pdf-to-image">PDF to Image Extractor</a>:</strong> Extract vector pages from PDF documents into separate PNG grids.</li>
+                    <li><strong><a href="./#/tool/base64-image">Image to Base64 Converter</a>:</strong> Compile raw image buffers directly into inline data-URI arrays.</li>
+                    <li><strong><a href="./#/tool/heic-to-jpg">HEIC to JPG Converter</a>:</strong> Convert high-efficiency Apple camera files into standard JPGs.</li>
+                    <li><strong><a href="./#/tool/svg-to-png">SVG to PNG Rasterizer</a>:</strong> Convert vector SVG layouts into lossless high-resolution PNG grids.</li>
+                    <li><strong><a href="./#/tool/photo-editor">Mini Photo Adjuster</a>:</strong> Tweak photo brightness, canvas contrast, and color saturations.</li>
+                    <li><strong><a href="./#/tool/gif-maker">Video to GIF Creator</a>:</strong> Splice video files into looping animated GIF assets.</li>
+                </ul>
+
+                <h3>Developer &amp; Programming Utilities</h3>
+                <ul>
+                    <li><strong><a href="./#/tool/password-generator">Secure Password Generator</a>:</strong> Create secure randomized passwords with length sliders, complexity check toggles, and live strength metrics.</li>
+                    <li><strong><a href="./#/tool/json-formatter">JSON Formatter</a>:</strong> Beautify, minify, parse-validate, and color syntax-highlight raw JSON blocks with responsive alert checks.</li>
+                    <li><strong><a href="./#/tool/color-picker">Color Picker &amp; Contrast Inspector</a>:</strong> Inspect HEX/RGB/HSL values, review WCAG contrast checkers, and generate coordinated 5-color palettes.</li>
+                    <li><strong><a href="./#/tool/html-beautifier">HTML Beautifier</a>:</strong> Format tags and indent element structures in HTML blocks.</li>
+                    <li><strong><a href="./#/tool/css-minifier">CSS Style Minifier</a>:</strong> Strip comments and compress whitespace to deliver tiny styling files.</li>
+                    <li><strong><a href="./#/tool/js-obfuscator">Javascript Obfuscator</a>:</strong> Scramble variables and code loops to guard client scripts.</li>
+                    <li><strong><a href="./#/tool/md5-hash">MD5 Hash Generator</a>:</strong> Compute MD5 integrity fingerprints from custom file or text buffers.</li>
+                    <li><strong><a href="./#/tool/sha256-hash">SHA-256 Hash Builder</a>:</strong> Generate secure SHA-256 signature matrices from inputs.</li>
+                    <li><strong><a href="./#/tool/regex-tester">Regular Expression Tester</a>:</strong> Match patterns against text inputs showing capture lists.</li>
+                    <li><strong><a href="./#/tool/sql-formatter">SQL Query Beautifier</a>:</strong> Clean indentations, caps, and lines on complicated database queries.</li>
+                    <li><strong><a href="./#/tool/epoch-converter">Unix Epoch Time Converter</a>:</strong> Translate timestamps into local human dates and vice versa.</li>
+                    <li><strong><a href="./#/tool/xml-json">XML to JSON Converter</a>:</strong> Parse hierarchical XML buffers and format them into JSON.</li>
+                    <li><strong><a href="./#/tool/hex-rgb">HEX to RGB Converter</a>:</strong> Convert code arrays between HEX colors, RGB values, and HSL lists.</li>
+                    <li><strong><a href="./#/tool/cron-descriptor">Cron Expression Evaluator</a>:</strong> Translate scheduling patterns into human-readable text logs.</li>
+                    <li><strong><a href="./#/tool/yaml-json">YAML to JSON Converter</a>:</strong> Reformat clean indent configurations into structured JSON grids.</li>
+                    <li><strong><a href="./#/tool/url-parser">URL Query Parser</a>:</strong> Audit protocol, host, port, pathway, and arguments inside strings.</li>
+                    <li><strong><a href="./#/tool/bcrypt-generator">BCrypt Password Hasher</a>:</strong> Compute heavily-salted cryptographic BCrypt hashes securely.</li>
+                </ul>
+
+                <h3>AI Content &amp; Creative Tools</h3>
+                <ul>
+                    <li><strong><a href="./#/tool/ai-caption-generator">AI Caption Generator</a>:</strong> Draft highly-engaging captions for Instagram, LinkedIn, and Twitter/X with local smart generative tone engines.</li>
+                    <li><strong><a href="./#/tool/ai-hashtag-generator">AI Hashtag Generator</a>:</strong> Generate collections of popular, trending, and niche social media hashtags matching your prompts.</li>
+                    <li><strong><a href="./#/tool/ai-logo-maker">AI Logo Maker</a>:</strong> Synthesize custom brand design styles matching descriptions.</li>
+                    <li><strong><a href="./#/tool/ai-voiceover">AI Voiceover Synthesizer</a>:</strong> Convert text blocks to life-like audio tracks with custom speech sliders.</li>
+                    <li><strong><a href="./#/tool/ai-image-generator">AI Image Generator</a>:</strong> Generate vivid concept art graphics using advanced machine vision models.</li>
+                    <li><strong><a href="./#/tool/ai-email-writer">AI Email Copywriter</a>:</strong> Draft persuasive professional email sequences matching core outlines.</li>
+                    <li><strong><a href="./#/tool/ai-cover-letter">AI Cover Letter Draft</a>:</strong> Build compelling cover letter outlines mapped to specific resumes.</li>
+                    <li><strong><a href="./#/tool/ai-code-assistant">AI Code Assistant</a>:</strong> Explain syntax structures, translate syntax, or debug system loops.</li>
+                    <li><strong><a href="./#/tool/ai-summarizer">AI Text Summarizer</a>:</strong> Distill bulky articles down into core bullets and critical takeaways.</li>
+                    <li><strong><a href="./#/tool/ai-translator">AI Language Translator</a>:</strong> Translate complex colloquial phrases between 75+ global languages.</li>
+                </ul>
+
+                <h3>SEO &amp; Web Optimization Utilities</h3>
+                <ul>
+                    <li><strong><a href="./#/tool/meta-tag-generator">Meta Tag Generator</a>:</strong> Build complete SEO meta tag matrices with Google SERP desktop browser live rendering preview templates.</li>
+                    <li><strong><a href="./#/tool/backlink-checker">Backlink Analyzer</a>:</strong> Audit inbound referral profiles and locate indexing anchors.</li>
+                    <li><strong><a href="./#/tool/domain-authority">Domain Authority Checker</a>:</strong> Evaluate organic ranking strengths and link-juice distributions.</li>
+                    <li><strong><a href="./#/tool/keyword-tracker">Keyword Rank Tracker</a>:</strong> Monitor search positions across targeted terms dynamically.</li>
+                    <li><strong><a href="./#/tool/sitemap-generator">Sitemap XML Generator</a>:</strong> Map complete site directories into indexing schema hierarchies.</li>
+                    <li><strong><a href="./#/tool/robots-txt-builder">Robots.txt Builder</a>:</strong> Construct directives telling web spiders what paths to crawl.</li>
+                    <li><strong><a href="./#/tool/redirect-checker">301/302 Redirect Checker</a>:</strong> Audit HTTP status response sequences across referral hops.</li>
+                    <li><strong><a href="./#/tool/broken-link-finder">Broken Link Auditor</a>:</strong> Scan site trees to find dead links and 404 anchors.</li>
+                    <li><strong><a href="./#/tool/rich-snippet-validator">Schema Markup Builder</a>:</strong> Encode rich snippet JSON-LD metadata matrices directly.</li>
+                    <li><strong><a href="./#/tool/keyword-density">Keyword Density Checker</a>:</strong> Analyze text matrices to locate stuffed keyword distributions.</li>
+                    <li><strong><a href="./#/tool/h1-h2-checker">Header Tag Auditor</a>:</strong> Inspect header nesting configurations on landing structures.</li>
+                    <li><strong><a href="./#/tool/ssl-checker">SSL Certificate Checker</a>:</strong> Verify certificate expirations and security key configurations.</li>
+                    <li><strong><a href="./#/tool/pagespeed-auditor">Page Speed Auditor</a>:</strong> Assess core web vitals speed, layout shifts, and delays.</li>
+                    <li><strong><a href="./#/tool/plagiarism-detector">Plagiarism Detector</a>:</strong> Scan copy databases to locate matched intellectual patterns.</li>
+                    <li><strong><a href="./#/tool/url-encoder-decoder">URL Encoder / Decoder</a>:</strong> Encode string components safely into standard query strings.</li>
+                    <li><strong><a href="./#/tool/meta-extractor">Meta Tag Extractor</a>:</strong> Scrape meta title, tags, and OG arrays from any live URL.</li>
+                </ul>
+
+                <h3>Text &amp; Content Formatting Tools</h3>
+                <ul>
+                    <li><strong><a href="./#/tool/word-counter">Word Counter</a>:</strong> Count words, characters, sentences, paragraphs, reading speed, and text density in real time.</li>
+                    <li><strong><a href="./#/tool/case-converter">String Case Converter</a>:</strong> Change text to uppercase, lowercase, sentence, title, or camelCase.</li>
+                    <li><strong><a href="./#/tool/lorem-ipsum">Lorem Ipsum Generator</a>:</strong> Generate placeholder layout copy using adjustable paragraph blocks.</li>
+                    <li><strong><a href="./#/tool/slug-generator">URL Slug Builder</a>:</strong> Clean special characters from string titles to generate URL components.</li>
+                    <li><strong><a href="./#/tool/text-to-speech">Browser Speech Synth</a>:</strong> Read your text inputs aloud using HTML5 Web Speech engines.</li>
+                    <li><strong><a href="./#/tool/speech-to-text">Voice Input Transcriber</a>:</strong> Transcribe your microphone spoken words into plain text scripts.</li>
+                    <li><strong><a href="./#/tool/binary-text">Binary / Text Translator</a>:</strong> Convert text arrays into binary byte fields and vice versa.</li>
+                    <li><strong><a href="./#/tool/base64-text">Base64 Text Encoder</a>:</strong> Encode text strings into standardized secure MIME Base64 blocks.</li>
+                    <li><strong><a href="./#/tool/find-replace">Bulk Find &amp; Replace</a>:</strong> Search string files for custom tokens to replace them in batch.</li>
+                    <li><strong><a href="./#/tool/diff-checker">Text Diff Auditor</a>:</strong> Compare text files side-by-side to highlight added or removed strings.</li>
+                    <li><strong><a href="./#/tool/markdown-preview">Markdown Live Reader</a>:</strong> Preview formatted markdown structures in real-time side panels.</li>
+                    <li><strong><a href="./#/tool/strip-html">HTML Tags Stripper</a>:</strong> Clean all script, division, and style tags from text inputs.</li>
+                    <li><strong><a href="./#/tool/string-length">String Inspector</a>:</strong> Find counts, size, whitespaces, and hex profiles of strings.</li>
+                </ul>
+
+                <h3>Quick Mathematical Calculators</h3>
+                <ul>
+                    <li><strong><a href="./#/tool/bmi-calculator">BMI Calculator</a>:</strong> Simple height and weight calculator (Metric and Imperial) with visual range gauge and health recommendations.</li>
+                    <li><strong><a href="./#/tool/gst-calculator">GST Calculator</a>:</strong> Input original amounts, tax percentages, and calculate CGST, SGST, total tax, and net bills.</li>
+                    <li><strong><a href="./#/tool/age-calculator">Age Calculator</a>:</strong> Select birth dates and instantly calculate exact age in years, months, weeks, days, and hours with birthday countdowns.</li>
+                    <li><strong><a href="./#/tool/scientific-calc">Scientific Calculator</a>:</strong> Perform trigonometry, root algorithms, log scales, and algebra calculations.</li>
+                    <li><strong><a href="./#/tool/loan-emi">Loan EMI Calculator</a>:</strong> Formulate monthly mortgage amortizations showing total interests.</li>
+                    <li><strong><a href="./#/tool/compound-interest">Compound Interest Calc</a>:</strong> Chart compounding growth schedules across variable interest rates.</li>
+                    <li><strong><a href="./#/tool/tip-calculator">Tip &amp; Bill Splitter</a>:</strong> Compute tip sums and split invoices evenly among group tables.</li>
+                    <li><strong><a href="./#/tool/discount-calculator">Sales Discount Calc</a>:</strong> Find direct savings, markdown values, and initial costs.</li>
+                    <li><strong><a href="./#/tool/sales-tax">Sales Tax Calculator</a>:</strong> Compute custom local state and regional tax rates on goods.</li>
+                    <li><strong><a href="./#/tool/mortgage-calc">Affordability Calculator</a>:</strong> Assess down payments, tax, insurance, and interest schedules.</li>
+                    <li><strong><a href="./#/tool/binary-calculator">Binary Bitwise Calculator</a>:</strong> Add, subtract, or bitwise XOR binary byte files together.</li>
+                    <li><strong><a href="./#/tool/gpa-calculator">Student GPA Calculator</a>:</strong> Calculate grade point averages based on credit loads and results.</li>
+                    <li><strong><a href="./#/tool/currency-converter">Currency Exchange Converter</a>:</strong> Evaluate real-time foreign currency conversions securely.</li>
+                    <li><strong><a href="./#/tool/date-duration">Date Duration Finder</a>:</strong> Compute the precise number of years, weeks, or days between dates.</li>
+                    <li><strong><a href="./#/tool/percentage-calc">Percentage Ratio Finder</a>:</strong> Compute percentages, percentage increases, or value ratios.</li>
+                    <li><strong><a href="./#/tool/fraction-decimal">Fraction to Decimal</a>:</strong> Simplify complex algebraic fractions into rational floats.</li>
+                    <li><strong><a href="./#/tool/crypto-profit">Crypto Profit Calculator</a>:</strong> Calculate ROI earnings on crypto asset swaps with fee cuts.</li>
+                </ul>
+
+                <h3>Social Media Optimization Tools</h3>
+                <ul>
+                    <li><strong><a href="./#/tool/yt-thumbnail">YouTube Thumbnail Downloader</a>:</strong> Scrape and download high-resolution cover graphics from any YouTube URL.</li>
+                    <li><strong><a href="./#/tool/insta-downloader">Instagram Video Grabber</a>:</strong> Scrape direct high-definition MP4 stream urls from post inputs.</li>
+                    <li><strong><a href="./#/tool/twitter-downloader">Twitter Video Downloader</a>:</strong> Grab public media streams from tweets into structured buffers.</li>
+                    <li><strong><a href="./#/tool/fb-downloader">Facebook Video Grabber</a>:</strong> Scrape and convert Facebook post videos into standard formats.</li>
+                    <li><strong><a href="./#/tool/tiktok-downloader">TikTok Watermark Remover</a>:</strong> Download high-definition TikTok videos stripped of overlay stamps.</li>
+                    <li><strong><a href="./#/tool/bio-link">Bio Link Page Builder</a>:</strong> Compile an elegant mobile-first landing dashboard for links.</li>
+                    <li><strong><a href="./#/tool/username-checker">Username Availability Auditor</a>:</strong> Scan username registers across major social networks at once.</li>
+                    <li><strong><a href="./#/tool/tweet-generator">Mock Tweet Builder</a>:</strong> Design fake high-resolution Twitter posts for banners or jokes.</li>
+                    <li><strong><a href="./#/tool/sub-counter">Live Subscriber Counter</a>:</strong> Chart live subscriber feeds from popular social media handles.</li>
+                    <li><strong><a href="./#/tool/linkedin-formatter">LinkedIn Bold Text Styler</a>:</strong> Convert regular typography into mathematical bold script for feeds.</li>
+                    <li><strong><a href="./#/tool/whatsapp-link">WhatsApp Click-to-Chat</a>:</strong> Generate customized WhatsApp pre-filled chat anchors.</li>
+                    <li><strong><a href="./#/tool/pinterest-downloader">Pinterest Media Grabber</a>:</strong> Scrape clean full-sized graphics and loop assets from Pinterest.</li>
+                    <li><strong><a href="./#/tool/qr-wifi">QR Code Wi-Fi Generator</a>:</strong> Design direct scan-to-join Wi-Fi network cards for lobbies.</li>
+                    <li><strong><a href="./#/tool/social-safe-font">Unicode Text Transformer</a>:</strong> Transform simple phrases into Gothic, bubble, or cursive symbols.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Why Choose ToolsPlus for Your Daily Workflow?</h2>
+                <p>ToolsPlus is engineered for maximum speed, security, and accessibility. We offer a high-performance experience with key advantages:</p>
+                <ul>
+                    <li><strong>Ultra-Fast Performance:</strong> Zero network latency since all processes compile instantly on your device.</li>
+                    <li><strong>Absolute Privacy:</strong> Zero cloud logs, preserving total confidentiality of your documents, code, and images.</li>
+                    <li><strong>Mobile Friendly:</strong> Responsive glassmorphic layout optimized for smartphones, tablets, and desktops.</li>
+                    <li><strong>Zero Fees:</strong> 100% free with no premium paywalls or monthly recurring billing.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Important Platform Indexes and Pages</h2>
+                <p>Access our primary platform directories and administrative information pages:</p>
+                <ul>
+                    <li><strong><a href="./#/tools">All Web Tools Directory</a>:</strong> Explore the complete collection of 100+ browser tools and developer resources.</li>
+                    <li><strong><a href="./#/about">About ToolsPlus</a>:</strong> Read our technical specs, developer background, and client-side processing mission.</li>
+                    <li><strong><a href="./#/blog">ToolsPlus Technical Blog</a>:</strong> Stay informed on local processing advancements, WebAssembly utilities, and browser tools.</li>
+                    <li><strong><a href="./#/contact">Get in Touch / Support</a>:</strong> Submit feature requests, bug reports, and reach our developer team.</li>
+                    <li><strong><a href="./#/privacy">Privacy Policy &amp; Terms of Service</a>:</strong> Review how our local client-side processing architecture protects your data.</li>
+                </ul>
+            </section>
+        </article>
+    </main>
+
+    <!-- Banner AdSense Optimized Spacing (Pre-coded for monetization) -->
+    <div class="adsense-banner-container container">
+        <div class="adsense-card">
+            <span class="ads-label">ADVERTISEMENT</span>
+            <div class="adsense-placeholder">
+                <p>Premium Utilities Sponsor. Supporting ToolsPlus.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Premium Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <!-- Brand & Intro -->
+            <div class="footer-brand-col">
+                <div class="logo">
+                    <div class="logo-icon" style="padding: 0; overflow: hidden; background: transparent; box-shadow: none;">
+                        <img src="logo.png?v=1.2" alt="ToolsPlus" width="32" height="32" style="width: 100%; height: 100%; object-fit: cover; border-radius: 8px;">
+                    </div>
+                    <span class="logo-text">TOOLS<span class="text-gradient">PLUS</span></span>
+                </div>
+                <p class="footer-desc">
+                    The ultimate high-speed toolbox. We provide over 13 interactive utilities and a 90-entry directory, AI generators, SEO boosters, image tools, and quick calculators.
+                </p>
+                <div class="social-row">
+                    <a href="#" class="social-btn" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+                    <a href="#" class="social-btn" aria-label="GitHub"><i data-lucide="github"></i></a>
+                    <a href="#" class="social-btn" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+                    <a href="#" class="social-btn" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+                </div>
+            </div>
+
+            <!-- Link Column 1: Popular Categories -->
+            <div class="footer-links-col">
+                <h4 class="footer-title">Tools</h4>
+                <ul>
+                    <li><a href="#/category/ai">AI Generators</a></li>
+                    <li><a href="#/category/seo">SEO Utilities</a></li>
+                    <li><a href="#/category/image">Image Compressors</a></li>
+                    <li><a href="#/category/text">Text Editors</a></li>
+                    <li><a href="#/category/developer">Dev Utilities</a></li>
+                    <li><a href="#/category/calculator">Calculators</a></li>
+                </ul>
+            </div>
+
+            <!-- Link Column 2: Resources & Company -->
+            <div class="footer-links-col">
+                <h4 class="footer-title">Company</h4>
+                <ul>
+                    <li><a href="#/about">About Us</a></li>
+                    <li><a href="#/blog">Official Blog</a></li>
+                    <li><a href="#/contact">Get in Touch</a></li>
+                    <li><a href="#/privacy">Privacy Policy</a></li>
+                    <li><a href="#/privacy">Terms of Service</a></li>
+                    <li><a href="#/privacy">Cookie Policy</a></li>
+                </ul>
+            </div>
+
+            <!-- Newsletter Signup -->
+            <div class="footer-newsletter-col">
+                <h4 class="footer-title">Stay Updated</h4>
+                <p class="newsletter-desc">Subscribe to get notifications when new online tools are released weekly.</p>
+                <form id="newsletter-form" class="newsletter-form" onsubmit="event.preventDefault(); alert('Thank you for subscribing to ToolsPlus!'); this.reset();">
+                    <input type="email" placeholder="Enter your email" required autocomplete="off">
+                    <button type="submit" class="newsletter-submit" aria-label="Subscribe">
+                        <i data-lucide="arrow-right"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Bottom Copyright Row -->
+        <div class="footer-bottom">
+            <div class="container footer-bottom-flex">
+                <p>&copy; 2026 ToolsPlus. Engineered for maximum speed and productivity. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#/privacy">Privacy</a>
+                    <span>&middot;</span>
+                    <a href="#/privacy">Terms</a>
+                    <span>&middot;</span>
+                    <a href="#/contact">Support</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Floating Notifications toast container -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- Lucide Icons Script (Moved here to eliminate render-blocking) -->
+    <script src="https://unpkg.com/lucide@latest" defer></script>
+    <!-- Core Javascript Code (Added defer to prevent render blocking) -->
+    <script src="app.js" defer></script>
+</body>
+</html>
